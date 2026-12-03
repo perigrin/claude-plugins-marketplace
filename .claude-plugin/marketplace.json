@@ -35,6 +35,15 @@
       },
       "description": "Agentic Perl development — version-aware code generation, Test2 testing, dependency management, static analysis, and regression testing. PVM is the reference backend.",
       "version": "0.1.0"
+    },
+    {
+      "name": "toolsmith",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/perigrin/toolsmith.git"
+      },
+      "description": "Stops agents from writing throwaway helper scripts: agents check a shared tool catalog and a toolsmith subagent builds, changes and catalogs reusable command-line tools in a git-backed tools repo. Fork of prime-radiant-inc/toolsmith.",
+      "version": "0.1.0"
     }
   ]
 }
