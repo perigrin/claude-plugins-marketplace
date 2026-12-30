@@ -43,7 +43,7 @@
         "url": "https://github.com/perigrin/toolsmith.git"
       },
       "description": "Stops agents from writing throwaway helper scripts: agents check a shared tool catalog and a toolsmith subagent builds, changes and catalogs reusable command-line tools in a git-backed tools repo. Fork of prime-radiant-inc/toolsmith.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
