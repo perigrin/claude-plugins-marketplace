@@ -34,7 +34,7 @@
         "url": "https://github.com/perigrin/perl-development-plugin.git"
       },
       "description": "Agentic Perl development — version-aware code generation, Test2 testing, dependency management, static analysis, and regression testing. PVM is the reference backend.",
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
       "name": "toolsmith",
